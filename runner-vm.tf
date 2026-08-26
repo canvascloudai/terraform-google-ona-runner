@@ -330,7 +330,7 @@ resource "google_compute_region_autoscaler" "runner" {
   project = var.project_id
 
   autoscaling_policy {
-    min_replicas    = 1 # Always maintain at least 1 runner instance
+    min_replicas    = 2 # Always maintain at least 1 runner instance
     max_replicas    = 2 # Allow up to 2 instances for rollouts, scale down to min after
     cooldown_period = 60
 
